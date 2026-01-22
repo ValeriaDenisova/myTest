@@ -1,0 +1,473 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="/assets/style.css" />
+    <title>Таблица</title>
+  </head>
+  <body>
+    <table id="table">
+      <thead>
+        <tr>
+          <th>Показатель</th>
+          <th class="current_day">Текущий день</th>
+          <th>Вчера</th>
+          <th>Этот день недели</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Выручка</td>
+          <td class="current_day"><span class="meaning">500 521</span></td>
+          <td class="yesterday">
+            <span class="meaning">480 521</span>
+            <span class="percentages">4%</span>
+          </td>
+          <td class="this_day red"><span class="meaning">4 805 121</span></td>
+        </tr>
+        <tr style="display: none">
+          <td class="chart_wrapper" colspan="4">
+            <div class="chart">
+              <div class="point point_vertically__one"></div>
+              <div class="point point_vertically__two"></div>
+              <div class="point point_vertically__three"></div>
+              <div class="point point_vertically__four"></div>
+              <div class="point point_vertically__five"></div>
+              <div class="point point_vertically__six"></div>
+              <div class="point point_horizontally__one"></div>
+              <div class="point point_horizontally__two"></div>
+              <div class="point point_horizontally__three"></div>
+              <div class="point point_horizontally__four"></div>
+              <div class="point point_horizontally__five"></div>
+              <div class="point point_horizontally__six"></div>
+              <div class="line_vertically"></div>
+              <div class="line_horizontally"></div>
+              <div class="point_value point_value__one"></div>
+              <div class="point_value point_value__two"></div>
+              <div class="point_value point_value__three"></div>
+              <div class="point_value point_value__four"></div>
+              <div class="point_value point_value__five"></div>
+              <div class="point_value point_value__six"></div>
+              <span class="number number_one"></span>
+              <span class="number number_two"></span>
+              <span class="number number_three"></span>
+              <span class="number number_four"></span>
+              <span class="number number_five"></span>
+              <div class="line_value line_value__one"></div>
+              <div class="line_value line_value__two"></div>
+              <div class="line_value line_value__three"></div>
+              <div class="line_value line_value__four"></div>
+              <div class="line_value line_value__five"></div>
+            </div>
+          </td>
+        </tr>
+        <tr>
+          <td>Наличные</td>
+          <td class="current_day"><span class="meaning">300 000</span></td>
+          <td class="yesterday">
+            <span class="meaning">300 000</span>
+            <span class="percentages">0%</span>
+          </td>
+          <td class="this_day"><span class="meaning">300 000</span></td>
+        </tr>
+        <tr style="display: none">
+          <td class="chart_wrapper" colspan="4">
+            <div class="chart">
+              <div class="point point_vertically__one"></div>
+              <div class="point point_vertically__two"></div>
+              <div class="point point_vertically__three"></div>
+              <div class="point point_vertically__four"></div>
+              <div class="point point_vertically__five"></div>
+              <div class="point point_vertically__six"></div>
+              <div class="point point_horizontally__one"></div>
+              <div class="point point_horizontally__two"></div>
+              <div class="point point_horizontally__three"></div>
+              <div class="point point_horizontally__four"></div>
+              <div class="point point_horizontally__five"></div>
+              <div class="point point_horizontally__six"></div>
+              <div class="line_vertically"></div>
+              <div class="line_horizontally"></div>
+              <div class="point_value point_value__one"></div>
+              <div class="point_value point_value__two"></div>
+              <div class="point_value point_value__three"></div>
+              <div class="point_value point_value__four"></div>
+              <div class="point_value point_value__five"></div>
+              <div class="point_value point_value__six"></div>
+              <span class="number number_one"></span>
+              <span class="number number_two"></span>
+              <span class="number number_three"></span>
+              <span class="number number_four"></span>
+              <span class="number number_five"></span>
+              <div class="line_value line_value__one"></div>
+              <div class="line_value line_value__two"></div>
+              <div class="line_value line_value__three"></div>
+              <div class="line_value line_value__four"></div>
+              <div class="line_value line_value__five"></div>
+            </div>
+          </td>
+        </tr>
+        <tr>
+          <td>Безналичный расчет</td>
+          <td class="current_day"><span class="meaning">100 000</span></td>
+          <td class="yesterday">
+            <span class="meaning">100 000</span>
+            <span class="percentages">0%</span>
+          </td>
+          <td class="this_day"><span class="meaning">100 000</span></td>
+        </tr>
+        <tr style="display: none">
+          <td class="chart_wrapper" colspan="4">
+            <div class="chart">
+              <div class="point point_vertically__one"></div>
+              <div class="point point_vertically__two"></div>
+              <div class="point point_vertically__three"></div>
+              <div class="point point_vertically__four"></div>
+              <div class="point point_vertically__five"></div>
+              <div class="point point_vertically__six"></div>
+              <div class="point point_horizontally__one"></div>
+              <div class="point point_horizontally__two"></div>
+              <div class="point point_horizontally__three"></div>
+              <div class="point point_horizontally__four"></div>
+              <div class="point point_horizontally__five"></div>
+              <div class="point point_horizontally__six"></div>
+              <div class="line_vertically"></div>
+              <div class="line_horizontally"></div>
+              <div class="point_value point_value__one"></div>
+              <div class="point_value point_value__two"></div>
+              <div class="point_value point_value__three"></div>
+              <div class="point_value point_value__four"></div>
+              <div class="point_value point_value__five"></div>
+              <div class="point_value point_value__six"></div>
+              <span class="number number_one"></span>
+              <span class="number number_two"></span>
+              <span class="number number_three"></span>
+              <span class="number number_four"></span>
+              <span class="number number_five"></span>
+              <div class="line_value line_value__one"></div>
+              <div class="line_value line_value__two"></div>
+              <div class="line_value line_value__three"></div>
+              <div class="line_value line_value__four"></div>
+              <div class="line_value line_value__five"></div>
+            </div>
+          </td>
+        </tr>
+        <tr>
+          <td>Кредитные карты</td>
+          <td class="current_day"><span class="meaning">100 521</span></td>
+          <td class="yesterday">
+            <span class="meaning">100 521</span>
+            <span class="percentages">0%</span>
+          </td>
+          <td class="this_day"><span class="meaning">100 521</span></td>
+        </tr>
+        <tr style="display: none">
+          <td class="chart_wrapper" colspan="4">
+            <div class="chart">
+              <div class="point point_vertically__one"></div>
+              <div class="point point_vertically__two"></div>
+              <div class="point point_vertically__three"></div>
+              <div class="point point_vertically__four"></div>
+              <div class="point point_vertically__five"></div>
+              <div class="point point_vertically__six"></div>
+              <div class="point point_horizontally__one"></div>
+              <div class="point point_horizontally__two"></div>
+              <div class="point point_horizontally__three"></div>
+              <div class="point point_horizontally__four"></div>
+              <div class="point point_horizontally__five"></div>
+              <div class="point point_horizontally__six"></div>
+              <div class="line_vertically"></div>
+              <div class="line_horizontally"></div>
+              <div class="point_value point_value__one"></div>
+              <div class="point_value point_value__two"></div>
+              <div class="point_value point_value__three"></div>
+              <div class="point_value point_value__four"></div>
+              <div class="point_value point_value__five"></div>
+              <div class="point_value point_value__six"></div>
+              <span class="number number_one"></span>
+              <span class="number number_two"></span>
+              <span class="number number_three"></span>
+              <span class="number number_four"></span>
+              <span class="number number_five"></span>
+              <div class="line_value line_value__one"></div>
+              <div class="line_value line_value__two"></div>
+              <div class="line_value line_value__three"></div>
+              <div class="line_value line_value__four"></div>
+              <div class="line_value line_value__five"></div>
+            </div>
+          </td>
+        </tr>
+        <tr>
+          <td>Средний чек, руб</td>
+          <td class="current_day"><span class="meaning">1 300</span></td>
+          <td class="yesterday">
+            <span class="meaning">900</span>
+            <span class="percentages">44%</span>
+          </td>
+          <td class="this_day green"><span class="meaning">900</span></td>
+        </tr>
+        <tr style="display: none">
+          <td class="chart_wrapper" colspan="4">
+            <div class="chart">
+              <div class="point point_vertically__one"></div>
+              <div class="point point_vertically__two"></div>
+              <div class="point point_vertically__three"></div>
+              <div class="point point_vertically__four"></div>
+              <div class="point point_vertically__five"></div>
+              <div class="point point_vertically__six"></div>
+              <div class="point point_horizontally__one"></div>
+              <div class="point point_horizontally__two"></div>
+              <div class="point point_horizontally__three"></div>
+              <div class="point point_horizontally__four"></div>
+              <div class="point point_horizontally__five"></div>
+              <div class="point point_horizontally__six"></div>
+              <div class="line_vertically"></div>
+              <div class="line_horizontally"></div>
+              <div class="point_value point_value__one"></div>
+              <div class="point_value point_value__two"></div>
+              <div class="point_value point_value__three"></div>
+              <div class="point_value point_value__four"></div>
+              <div class="point_value point_value__five"></div>
+              <div class="point_value point_value__six"></div>
+              <span class="number number_one"></span>
+              <span class="number number_two"></span>
+              <span class="number number_three"></span>
+              <span class="number number_four"></span>
+              <span class="number number_five"></span>
+              <div class="line_value line_value__one"></div>
+              <div class="line_value line_value__two"></div>
+              <div class="line_value line_value__three"></div>
+              <div class="line_value line_value__four"></div>
+              <div class="line_value line_value__five"></div>
+            </div>
+          </td>
+        </tr>
+        <tr>
+          <td>Средний гость, руб</td>
+          <td class="current_day"><span class="meaning">1 200</span></td>
+          <td class="yesterday">
+            <span class="meaning">800</span>
+            <span class="percentages">50%</span>
+          </td>
+          <td class="this_day green"><span class="meaning">800</span></td>
+        </tr>
+        <tr style="display: none">
+          <td class="chart_wrapper" colspan="4">
+            <div class="chart">
+              <div class="point point_vertically__one"></div>
+              <div class="point point_vertically__two"></div>
+              <div class="point point_vertically__three"></div>
+              <div class="point point_vertically__four"></div>
+              <div class="point point_vertically__five"></div>
+              <div class="point point_vertically__six"></div>
+              <div class="point point_horizontally__one"></div>
+              <div class="point point_horizontally__two"></div>
+              <div class="point point_horizontally__three"></div>
+              <div class="point point_horizontally__four"></div>
+              <div class="point point_horizontally__five"></div>
+              <div class="point point_horizontally__six"></div>
+              <div class="line_vertically"></div>
+              <div class="line_horizontally"></div>
+              <div class="point_value point_value__one"></div>
+              <div class="point_value point_value__two"></div>
+              <div class="point_value point_value__three"></div>
+              <div class="point_value point_value__four"></div>
+              <div class="point_value point_value__five"></div>
+              <div class="point_value point_value__six"></div>
+              <span class="number number_one"></span>
+              <span class="number number_two"></span>
+              <span class="number number_three"></span>
+              <span class="number number_four"></span>
+              <span class="number number_five"></span>
+              <div class="line_value line_value__one"></div>
+              <div class="line_value line_value__two"></div>
+              <div class="line_value line_value__three"></div>
+              <div class="line_value line_value__four"></div>
+              <div class="line_value line_value__five"></div>
+            </div>
+          </td>
+        </tr>
+        <tr>
+          <td>Удаление из чека (после оплаты), руб</td>
+          <td class="current_day"><span class="meaning">1 000</span></td>
+          <td class="yesterday">
+            <span class="meaning">1 100</span>
+            <span class="percentages">-9%</span>
+          </td>
+          <td class="this_day green"><span class="meaning">900</span></td>
+        </tr>
+        <tr style="display: none">
+          <td class="chart_wrapper" colspan="4">
+            <div class="chart">
+              <div class="point point_vertically__one"></div>
+              <div class="point point_vertically__two"></div>
+              <div class="point point_vertically__three"></div>
+              <div class="point point_vertically__four"></div>
+              <div class="point point_vertically__five"></div>
+              <div class="point point_vertically__six"></div>
+              <div class="point point_horizontally__one"></div>
+              <div class="point point_horizontally__two"></div>
+              <div class="point point_horizontally__three"></div>
+              <div class="point point_horizontally__four"></div>
+              <div class="point point_horizontally__five"></div>
+              <div class="point point_horizontally__six"></div>
+              <div class="line_vertically"></div>
+              <div class="line_horizontally"></div>
+              <div class="point_value point_value__one"></div>
+              <div class="point_value point_value__two"></div>
+              <div class="point_value point_value__three"></div>
+              <div class="point_value point_value__four"></div>
+              <div class="point_value point_value__five"></div>
+              <div class="point_value point_value__six"></div>
+              <span class="number number_one"></span>
+              <span class="number number_two"></span>
+              <span class="number number_three"></span>
+              <span class="number number_four"></span>
+              <span class="number number_five"></span>
+              <div class="line_value line_value__one"></div>
+              <div class="line_value line_value__two"></div>
+              <div class="line_value line_value__three"></div>
+              <div class="line_value line_value__four"></div>
+              <div class="line_value line_value__five"></div>
+            </div>
+          </td>
+        </tr>
+        <tr>
+          <td>Удаление из чека (до оплаты), руб</td>
+          <td class="current_day"><span class="meaning">1 300</span></td>
+          <td class="yesterday">
+            <span class="meaning">1 300</span>
+            <span class="percentages">0%</span>
+          </td>
+          <td class="this_day green"><span class="meaning">900</span></td>
+        </tr>
+        <tr style="display: none">
+          <td class="chart_wrapper" colspan="4">
+            <div class="chart">
+              <div class="point point_vertically__one"></div>
+              <div class="point point_vertically__two"></div>
+              <div class="point point_vertically__three"></div>
+              <div class="point point_vertically__four"></div>
+              <div class="point point_vertically__five"></div>
+              <div class="point point_vertically__six"></div>
+              <div class="point point_horizontally__one"></div>
+              <div class="point point_horizontally__two"></div>
+              <div class="point point_horizontally__three"></div>
+              <div class="point point_horizontally__four"></div>
+              <div class="point point_horizontally__five"></div>
+              <div class="point point_horizontally__six"></div>
+              <div class="line_vertically"></div>
+              <div class="line_horizontally"></div>
+              <div class="point_value point_value__one"></div>
+              <div class="point_value point_value__two"></div>
+              <div class="point_value point_value__three"></div>
+              <div class="point_value point_value__four"></div>
+              <div class="point_value point_value__five"></div>
+              <div class="point_value point_value__six"></div>
+              <span class="number number_one"></span>
+              <span class="number number_two"></span>
+              <span class="number number_three"></span>
+              <span class="number number_four"></span>
+              <span class="number number_five"></span>
+              <div class="line_value line_value__one"></div>
+              <div class="line_value line_value__two"></div>
+              <div class="line_value line_value__three"></div>
+              <div class="line_value line_value__four"></div>
+              <div class="line_value line_value__five"></div>
+            </div>
+          </td>
+        </tr>
+        <tr>
+          <td>Количество чеков</td>
+          <td class="current_day"><span class="meaning">34</span></td>
+          <td class="yesterday">
+            <span class="meaning">36</span> <span class="percentages">-6%</span>
+          </td>
+          <td class="this_day"><span class="meaning">34</span></td>
+        </tr>
+        <tr style="display: none">
+          <td class="chart_wrapper" colspan="4">
+            <div class="chart">
+              <div class="point point_vertically__one"></div>
+              <div class="point point_vertically__two"></div>
+              <div class="point point_vertically__three"></div>
+              <div class="point point_vertically__four"></div>
+              <div class="point point_vertically__five"></div>
+              <div class="point point_vertically__six"></div>
+              <div class="point point_horizontally__one"></div>
+              <div class="point point_horizontally__two"></div>
+              <div class="point point_horizontally__three"></div>
+              <div class="point point_horizontally__four"></div>
+              <div class="point point_horizontally__five"></div>
+              <div class="point point_horizontally__six"></div>
+              <div class="line_vertically"></div>
+              <div class="line_horizontally"></div>
+              <div class="point_value point_value__one"></div>
+              <div class="point_value point_value__two"></div>
+              <div class="point_value point_value__three"></div>
+              <div class="point_value point_value__four"></div>
+              <div class="point_value point_value__five"></div>
+              <div class="point_value point_value__six"></div>
+              <span class="number number_one"></span>
+              <span class="number number_two"></span>
+              <span class="number number_three"></span>
+              <span class="number number_four"></span>
+              <span class="number number_five"></span>
+              <div class="line_value line_value__one"></div>
+              <div class="line_value line_value__two"></div>
+              <div class="line_value line_value__three"></div>
+              <div class="line_value line_value__four"></div>
+              <div class="line_value line_value__five"></div>
+            </div>
+          </td>
+        </tr>
+        <tr>
+          <td>Количество гостей</td>
+          <td class="current_day"><span class="meaning">34</span></td>
+          <td class="yesterday">
+            <span class="meaning">36</span> <span class="percentages">-6%</span>
+          </td>
+          <td class="this_day green"><span class="meaning">32</span></td>
+        </tr>
+        <tr style="display: none">
+          <td class="chart_wrapper" colspan="4">
+            <div class="chart">
+              <div class="point point_vertically__one"></div>
+              <div class="point point_vertically__two"></div>
+              <div class="point point_vertically__three"></div>
+              <div class="point point_vertically__four"></div>
+              <div class="point point_vertically__five"></div>
+              <div class="point point_vertically__six"></div>
+              <div class="point point_horizontally__one"></div>
+              <div class="point point_horizontally__two"></div>
+              <div class="point point_horizontally__three"></div>
+              <div class="point point_horizontally__four"></div>
+              <div class="point point_horizontally__five"></div>
+              <div class="point point_horizontally__six"></div>
+              <div class="line_vertically"></div>
+              <div class="line_horizontally"></div>
+              <div class="point_value point_value__one"></div>
+              <div class="point_value point_value__two"></div>
+              <div class="point_value point_value__three"></div>
+              <div class="point_value point_value__four"></div>
+              <div class="point_value point_value__five"></div>
+              <div class="point_value point_value__six"></div>
+              <span class="number number_one"></span>
+              <span class="number number_two"></span>
+              <span class="number number_three"></span>
+              <span class="number number_four"></span>
+              <span class="number number_five"></span>
+              <div class="line_value line_value__one"></div>
+              <div class="line_value line_value__two"></div>
+              <div class="line_value line_value__three"></div>
+              <div class="line_value line_value__four"></div>
+              <div class="line_value line_value__five"></div>
+            </div>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+  </body>
+
+  <script src="/assets/script.js" defer></script>
+</html>
